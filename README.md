@@ -110,7 +110,7 @@ Cada regra do código nasceu de um arquivo real que quebrava o processo:
 
 ---
 
-##🔧 Decisões técnicas
+## 🔧 Decisões técnicas
 
 - **Streaming com generators (`yield`)**: as linhas são processadas uma a uma, sem carregar a planilha inteira em estruturas intermediárias.
 - **`openpyxl` em modo `read_only` / `write_only`**: menor uso de memória tanto na leitura quanto na escrita.
