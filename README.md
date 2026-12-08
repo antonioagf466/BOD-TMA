@@ -20,7 +20,7 @@
 
 - [Contexto e problema](#-contexto-e-problema)
 - [Solução](#-solução)
-- [Arquitetura do pipeline](#-arquitetura-do-pipeline)
+- [Arquitetura da pipeline](#-arquitetura-da-pipeline)
 - [Desafios reais e como foram resolvidos](#-desafios-reais-e-como-foram-resolvidos)
 - [Decisões técnicas](#-decisões-técnicas)
 - [Schema de saída](#-schema-de-saída)
@@ -64,7 +64,7 @@ Um script Python que:
 
 ---
 
-## 🏗️ Arquitetura do pipeline
+## 🏗️ Arquitetura da pipeline
 
 ```mermaid
 flowchart TD
