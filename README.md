@@ -3,7 +3,7 @@
 > Pipeline em Python que lê, valida, padroniza e consolida centenas de planilhas
 > **BOD-TMA** (Boletim de Operação de Dados do Transporte Metropolitano) enviadas
 > por diferentes empresas, cada uma com seu próprio layout, em um **único dataset
-> no schema de 30 colunas do SIA/AGERGS**.
+> no schema de 30 colunas do SIA**.
 
 > [!IMPORTANT]
 > **Todos os dados utilizados neste projeto são públicos, e seu uso neste portfólio foi autorizado pela AGERGS.**
