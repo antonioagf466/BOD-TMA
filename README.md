@@ -287,8 +287,8 @@ dados/
 **Antonio Augusto Geraldes Filho**
 Estudante de Análise e Desenvolvimento de Sistemas (Senac-RS) · Estagiário de Dados/TI na AGERGS
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/<seu-perfil>)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/<seu-usuario>)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antonio-augusto-geraldes-filho-b59bb234b/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/antonioagf466)
 
 ---
 
